@@ -122,6 +122,33 @@ $ npm test
  * Lead Maintainer: [Douglas Christopher Wilson](https://github.com/dougwilson)
  * [All Contributors](https://github.com/visionmedia/express/graphs/contributors)
 
+## Main Module Documentation
+
+The main module of this Express application is designed to provide a robust and flexible framework for building web applications. It includes features such as routing, middleware support, and a variety of HTTP utilities to streamline development.
+
+### Key Features
+
+- **Routing**: Define routes to handle different HTTP methods and URL patterns.
+- **Middleware**: Use middleware functions to handle requests, responses, and errors.
+- **HTTP Utilities**: Simplify tasks like setting headers, sending responses, and handling cookies.
+
+### Example Usage
+
+```javascript
+var express = require('express');
+var app = express();
+
+app.get('/', function (req, res) {
+  res.send('Hello World');
+});
+
+app.listen(3000, function () {
+  console.log('Server is running on port 3000');
+});
+```
+
+For more detailed information, please refer to the [Express documentation](http://expressjs.com/).
+
 ### License
 
   [MIT](LICENSE)
