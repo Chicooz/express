@@ -30,6 +30,27 @@ $ npm install express
 
   The quickest way to get started with express is to utilize the executable [`express(1)`](https://github.com/expressjs/generator) to generate an application as shown below:
 
+## Main Module
+
+  The main module of this Express application is `index.js`. It serves as the entry point and is responsible for setting up the server and defining the routes. Below is a brief overview of its structure:
+
+  ```javascript
+  var express = require('express');
+  var app = express();
+
+  // Define routes
+  app.get('/', function (req, res) {
+    res.send('Hello World');
+  });
+
+  // Start the server
+  app.listen(3000, function () {
+    console.log('Server is running on port 3000');
+  });
+  ```
+
+  This module initializes an Express application, sets up a basic route to respond with 'Hello World', and starts the server on port 3000.
+
   Install the executable. The executable's major version will match Express's:
 
 ```bash
