@@ -64,6 +64,43 @@ $ npm start
   * Executable for generating applications quickly
   * High test coverage
 
+## Main Module API
+
+### express()
+
+Creates an Express application. The express() function is a top-level function exported by the express module.
+
+#### Example
+
+```js
+var express = require('express');
+var app = express();
+```
+
+### app.get(path, callback)
+
+Routes HTTP GET requests to the specified path with the specified callback functions.
+
+#### Example
+
+```js
+app.get('/', function (req, res) {
+  res.send('Hello World');
+});
+```
+
+### app.listen(port, [hostname], [backlog], [callback])
+
+Binds and listens for connections on the specified host and port.
+
+#### Example
+
+```js
+app.listen(3000, function () {
+  console.log('Example app listening on port 3000!');
+});
+```
+
 ## Philosophy
 
   The Express philosophy is to provide small, robust tooling for HTTP servers, making
