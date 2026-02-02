@@ -64,6 +64,16 @@ $ npm start
   * Executable for generating applications quickly
   * High test coverage
 
+## Main Module Documentation
+
+The main module of this Express application is `index.js`, which serves as the entry point for the application. It initializes the Express server and sets up the basic routing and middleware configuration. Below is a brief overview of its functionality:
+
+- **Initialization**: The module requires the Express package and creates an instance of an Express application.
+- **Basic Routing**: It sets up a basic route to handle GET requests to the root URL ('/'), responding with 'Hello World'.
+- **Server Listening**: The application listens on port 3000, making it accessible via `http://localhost:3000`.
+
+This setup provides a simple starting point for building more complex applications by adding additional routes and middleware as needed.
+
 ## Philosophy
 
   The Express philosophy is to provide small, robust tooling for HTTP servers, making
